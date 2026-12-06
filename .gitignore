@@ -1,0 +1,27 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Данные приложения (SQLite-база, создаётся автоматически)
+data/
+*.db
+*.db-journal
+
+# Данные локального Prometheus (storage.tsdb.path из start-prometheus.bat)
+prom-data/
+
+# Секреты и локальные настройки
+.env
+
+# Мусор ОС
+Thumbs.db
+.DS_Store
